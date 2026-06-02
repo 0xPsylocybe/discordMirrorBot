@@ -1,0 +1,4 @@
+.env
+mirror_network.py
+__pycache__/
+*.pyc
